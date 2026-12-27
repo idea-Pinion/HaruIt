@@ -1,0 +1,14 @@
+/* 등장은 빠르게(0.45초), 퇴장은 더 빠르게(0.14초). transform과 opacity만 움직임 */
+html.js .a{opacity:0;transform:translate3d(0,calc(var(--dir,1) * 30px),0) scale(.975);transition:opacity .22s linear,transform .3s ease}
+html.js .a.l{transform:translate3d(-44px,0,0)}
+html.js .a.r{transform:translate3d(44px,0,0)}
+html.js .a.pop{transform:scale(.86)}
+html.js .a.fade{transform:none}
+html.js .leaving .a{transform:translate3d(0,calc(var(--dir,1) * -22px),0)}
+html.js .leaving .a.fade{transform:none}
+html.js .on .a{opacity:1;transform:none;transition:opacity .5s ease,transform .85s var(--out);transition-delay:calc(var(--d,0) * 1.4ms + 70ms)}
+html.js .prep,html.js .prep *{transition:none!important}
+.w{display:inline-block;overflow:hidden;vertical-align:top;padding:0 .05em .12em;margin:0 -.05em -.12em}
+.w>span{display:inline-block}
+html.js .w>span{transform:translateY(110%);transition:transform .14s ease}
+html.js .on .w>span{transform:none;transition:transform .9s var(--out) calc(var(--i) * 45ms + 60ms)}

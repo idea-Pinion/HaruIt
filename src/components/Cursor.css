@@ -1,0 +1,10 @@
+/* 마우스 포인터 */
+html.fine,html.fine *{cursor:none!important}
+#cdot,#cring{position:fixed;left:0;top:0;border-radius:50%;pointer-events:none;z-index:100;opacity:0}
+#cdot{width:14px;height:14px;margin:-7px 0 0 -7px;background:var(--green);border:2.5px solid #fff;box-shadow:0 2px 8px rgba(11,127,87,.45)}
+#cring{width:46px;height:46px;margin:-23px 0 0 -23px;border:2px solid var(--mint);background:rgba(78,203,150,.08);transition:width .25s var(--out),height .25s var(--out),margin .25s var(--out),background .25s,border-color .25s}
+#cring.hot{width:76px;height:76px;margin:-38px 0 0 -38px;background:rgba(78,203,150,.22);border-color:var(--green)}
+#cring.down{width:32px;height:32px;margin:-16px 0 0 -16px}
+html.pointing #cdot,html.pointing #cring{opacity:1}
+.spark{position:fixed;width:12px;height:12px;margin:-6px;border-radius:50%;pointer-events:none;z-index:99;animation:spark .55s var(--out) forwards}
+@keyframes spark{to{transform:translate(var(--x),var(--y)) scale(.2);opacity:0}}

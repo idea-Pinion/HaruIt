@@ -1,0 +1,16 @@
+.goalhead{font-size:62px!important;margin:18px 0 10px!important}
+.goalhead+p{font-size:21px;color:var(--sub)}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:40px;width:100%;margin:40px 0 32px}
+.stepc{padding:26px 16px;display:flex;flex-direction:column;align-items:center;gap:6px}
+.stepc .ico{width:64px;height:64px;margin-bottom:6px}
+.stepc h3{font-size:30px;color:var(--green)}
+.stepc p{font-size:16px;color:var(--sub)}
+.stepc:not(:last-child)::before{content:"→";position:absolute;right:-31px;top:50%;translate:0 -50%;font-size:22px;color:var(--mint);font-weight:800}
+.on .stepc{animation:lit 4.4s infinite;animation-delay:calc(var(--n) * 1.1s + .9s)}
+@keyframes lit{0%,22%{border-color:var(--mint);box-shadow:0 0 0 4px rgba(78,203,150,.3),0 14px 40px rgba(38,49,59,.07)}32%,100%{border-color:var(--line)}}
+.msg{font-family:var(--disp);font-size:30px;background:var(--green);color:#fff;border-radius:99px;padding:14px 40px}
+html.flow .goalhead{font-size:34px!important}
+html.flow .goalhead+p{font-size:16px}
+html.flow .steps{grid-template-columns:1fr 1fr;gap:12px;margin:28px 0 22px}
+html.flow .stepc::before{display:none}
+html.flow .msg{font-size:19px;padding:12px 22px;border-radius:20px}

@@ -1,0 +1,9 @@
+/* 뼈대: 화면은 고정, 장면 안의 글과 카드만 바뀐다 */
+html:not(.flow),html:not(.flow) body{height:100%;overflow:hidden}
+#stage{position:fixed;inset:0;z-index:1}
+.page{position:absolute;inset:0;visibility:hidden;pointer-events:none;transition:visibility 0s .24s}
+.page.on{visibility:visible;pointer-events:auto;transition:none}
+.box{position:absolute;left:50%;top:calc(50% - 24px);width:1200px;height:660px;transform:translate(-50%,-50%) scale(var(--s,1));display:flex;flex-direction:column;justify-content:center}
+html.flow #stage{position:relative}
+html.flow .page{position:relative;visibility:visible;pointer-events:auto;min-height:100vh;min-height:100svh;display:flex;align-items:center}
+html.flow .box{position:relative;left:auto;top:auto;transform:none;width:100%;max-width:640px;height:auto;margin:0 auto;padding:56px 20px}

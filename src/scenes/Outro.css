@@ -1,0 +1,16 @@
+.fin{display:grid;grid-template-columns:1fr 330px;gap:60px;align-items:center}
+.fin .logo svg{width:88px;height:88px}
+.fin .logo h1{font-size:108px}
+.sum{font-size:24px;font-weight:700;margin-bottom:22px}
+.sum b{color:var(--green)}
+.pills{display:flex;gap:10px;flex-wrap:wrap}
+.pills span{background:#fff;border:1px solid var(--line);border-radius:99px;padding:9px 18px;font-size:15px}
+.pills b{margin-right:6px}
+.qr{padding:28px;text-align:center}
+.qr svg{width:220px;height:220px;display:block;margin:0 auto 14px}
+.qr h3{font-size:25px}
+.qr p{font-size:15px;color:var(--mute);margin-bottom:18px}
+html.flow .fin{grid-template-columns:1fr;gap:28px}
+html.flow .fin .logo svg{width:56px;height:56px}
+html.flow .fin .logo h1{font-size:64px}
+html.flow .sum{font-size:18px}

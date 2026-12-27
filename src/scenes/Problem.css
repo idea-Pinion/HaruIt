@@ -1,0 +1,25 @@
+.g3{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.stat{padding:30px;height:360px;display:flex;flex-direction:column;align-items:flex-start}
+.big{font-family:var(--disp);font-size:96px;color:var(--green);line-height:1.1;margin:10px 0 2px;font-variant-numeric:tabular-nums}
+.big small{font-size:46px}
+.stat h3{font-size:24px}
+.stat p{font-size:16px;color:var(--mute);margin-top:4px}
+.meter{position:relative;height:18px;width:100%;border-radius:99px;background:#EDF3F6;margin-top:auto;overflow:hidden}
+.meter .zone{position:absolute;left:80%;right:0;top:0;bottom:0;background:repeating-linear-gradient(135deg,#BFEBD6 0 6px,#EAF8F1 6px 12px)}
+.meter .fill{position:absolute;left:0;top:0;bottom:0;width:58%;border-radius:99px;background:var(--mint);transform-origin:0 50%;transform:scaleX(0);transition:transform .2s}
+.on .meter .fill{transform:none;transition:transform 1.2s var(--out) .25s}
+.scale{width:100%;display:flex;justify-content:space-between;font-size:13px;color:var(--mute);margin-top:6px}
+.ten{width:100%;display:flex;justify-content:space-between;margin-top:auto;padding-bottom:16px}
+.ten i{width:26px;height:26px;border-radius:50%;background:#E3EDF3;transition:background .2s,transform .35s cubic-bezier(.3,1.8,.4,1);transition-delay:calc(var(--n,0) * 140ms + 350ms)}
+.on .ten i:nth-child(-n+3){background:var(--mint);transform:scale(1.14)}
+.loop{background:var(--mintbg);border-color:#CDEFDF;align-items:stretch}
+.loop h3{margin:14px 0 14px;font-size:27px}
+.loop ol{list-style:none;display:flex;flex-direction:column;gap:6px}
+.loop li.step{font-weight:800;font-size:18px;background:#fff;border-radius:12px;padding:11px 16px;text-align:center}
+.on .loop li.step{animation:turn 4.2s infinite;animation-delay:calc(var(--n) * 1.4s + .6s)}
+@keyframes turn{0%,30%{background:var(--green);color:#fff}40%,100%{background:#fff;color:var(--ink)}}
+.loop li.down{font-size:13px;color:var(--green);text-align:center;margin:-3px 0}
+.src{font-size:13px;color:var(--mute);margin-top:22px}
+html.flow .g3{grid-template-columns:1fr}
+html.flow .stat{height:auto;min-height:260px}
+html.flow .meter,html.flow .ten{margin-top:26px}

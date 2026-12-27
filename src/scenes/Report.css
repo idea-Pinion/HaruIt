@@ -1,0 +1,22 @@
+.rep{display:grid;grid-template-columns:1fr 54px 400px;gap:16px;align-items:center}
+.pick{position:absolute;left:16px;right:-18px;bottom:42px;display:flex;align-items:center;gap:14px;padding:16px 20px;border-radius:18px;box-shadow:0 22px 50px rgba(38,49,59,.18)}
+.pick em{font-style:normal;font-size:14px;font-weight:800;color:var(--green)}
+.pick b{font-size:18px;margin-right:auto}
+.add{position:relative;min-width:172px;height:42px;border-radius:99px;background:var(--mint);color:#06301F;font-size:14px;font-weight:800;display:grid;place-items:center;transition:background .2s,color .2s}
+.add span{grid-area:1/1;transition:opacity .15s}
+.add .done,.added .add .plus{opacity:0}
+.added .add .done{opacity:1}
+.added .add{background:var(--green);color:#fff;animation:ripple .6s ease-out}
+@keyframes ripple{0%{box-shadow:0 0 0 0 rgba(11,127,87,.45)}100%{box-shadow:0 0 0 18px rgba(11,127,87,0)}}
+.arrow{font-family:var(--disp);font-size:50px;color:var(--mint);text-align:center}
+.goals{padding:26px}
+.goals h3{font-size:25px;margin-bottom:4px}
+.goals p{font-size:14px;color:var(--mute);margin-bottom:12px}
+.goal{display:flex;justify-content:space-between;gap:8px;border-radius:14px;padding:16px;margin-top:10px;font-size:15px;font-weight:800;background:var(--mintbg);color:#06553A;transition:background .25s,transform .35s var(--out),opacity .25s}
+.goal .mark::before{content:"○ "}
+.goal.chk{background:var(--mint);color:#06301F}
+.goal.chk .mark::before{content:"✓ "}
+.goal.wait{opacity:0;transform:translateX(-26px)}
+html.flow .rep{grid-template-columns:1fr}
+html.flow .arrow{rotate:90deg}
+html.flow .pick{position:static;margin-top:12px;flex-wrap:wrap;gap:8px}

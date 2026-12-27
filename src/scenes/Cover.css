@@ -1,0 +1,15 @@
+.logo{display:flex;align-items:center;gap:26px;margin:18px 0 14px}
+.logo svg{width:120px;height:120px}
+.logo h1{font-size:146px;color:var(--navy);line-height:1.1;display:flex}
+.logo h1 span{display:inline-block}
+html.js .logo h1 span{opacity:0;transform:translateY(34px) scale(.9);transition:opacity .14s,transform .2s}
+html.js .on .logo h1 span{opacity:1;transform:none;transition:opacity .45s,transform 1s cubic-bezier(.3,1.5,.4,1);transition-delay:calc(var(--d) * 1.4ms)}
+.chip{font-size:16px;font-weight:700;color:var(--green);background:#fff;border:1px solid var(--line);border-radius:99px;padding:8px 22px}
+.lead{font-size:30px;font-weight:600}
+.lead b{color:var(--green);font-weight:800}
+.lead2{font-size:19px;color:var(--sub);margin-top:8px}
+.team{font-size:15px;color:var(--mute);margin-top:42px}
+.cue{margin-top:14px;font-size:13px;color:var(--mute);animation:bob 1.4s ease-in-out infinite}
+@keyframes bob{50%{transform:translateY(6px)}}
+html.flow .logo{gap:12px}html.flow .logo svg{width:60px;height:60px}html.flow .logo h1{font-size:72px}
+html.flow .lead{font-size:21px}html.flow .lead2{font-size:15px}html.flow .cue{display:none}

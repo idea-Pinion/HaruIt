@@ -1,0 +1,15 @@
+.g4{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.tech{overflow:hidden;text-align:center;padding-bottom:20px;display:flex;flex-direction:column}
+.tech .top{height:74px;background:linear-gradient(120deg,#D7F4E6,#DCEBFA)}
+.tech .ico{width:66px;height:66px;margin:-33px auto 10px}
+.tech h3{font-size:27px;color:var(--green);margin-bottom:8px}
+.tech ul{list-style:none;font-size:16px;font-weight:700;line-height:2;min-height:98px;padding:0 8px}
+.tech p{font-size:14px;color:var(--mute);border-top:1px solid var(--line);margin:10px 18px 0;padding-top:12px}
+.pipe{margin-top:22px;padding:18px 22px;display:flex;align-items:center;justify-content:center;gap:10px;flex-wrap:wrap;font-size:15px;font-weight:700}
+.pipe strong{color:var(--green);margin-right:6px}
+.pipe span{background:var(--mintbg);border-radius:99px;padding:6px 15px}
+.on .pipe span{animation:flow 3.5s infinite;animation-delay:calc(var(--n) * .5s + .8s)}
+@keyframes flow{0%,14%{background:var(--mint)}26%,100%{background:var(--mintbg)}}
+.pipe i{font-style:normal;color:var(--mute)}
+html.flow .g4{grid-template-columns:repeat(2,1fr);gap:12px}
+html.flow .tech ul{font-size:13px}

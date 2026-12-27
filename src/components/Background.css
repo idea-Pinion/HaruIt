@@ -1,0 +1,8 @@
+/* 배경 방울 */
+#bg{position:fixed;inset:0;overflow:hidden;pointer-events:none;z-index:0}
+.layer{position:absolute;inset:0;transition:translate .6s var(--out)}
+.bub{position:absolute;left:-25vmax;top:-25vmax;width:50vmax;height:50vmax;border-radius:50%;transition:transform 1.4s var(--out);animation:float var(--t,11s) ease-in-out infinite alternate;will-change:transform}
+.bub.g{background:radial-gradient(circle,rgba(78,203,150,.50) 0,rgba(78,203,150,.32) 40%,rgba(78,203,150,0) 70%)}
+.bub.b{background:radial-gradient(circle,rgba(156,203,240,.62) 0,rgba(156,203,240,.40) 40%,rgba(156,203,240,0) 70%)}
+@keyframes float{from{translate:0 0}to{translate:1.4vmin -2.8vmin}}
+.dot{position:absolute;left:0;top:0;border-radius:50%;opacity:.55;transition:transform 1.5s var(--out),translate .35s var(--out)}
