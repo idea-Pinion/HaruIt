@@ -1,0 +1,8 @@
+/* 일본어 화면 전용 */
+html:lang(ja){--disp:'M PLUS Rounded 1c','Hiragino Maru Gothic ProN',Meiryo,sans-serif;--body:'Pretendard JP Variable','Hiragino Sans','Yu Gothic UI',Meiryo,sans-serif}
+html:lang(ja) body{word-break:normal;line-break:strict}
+html:lang(ja) h1,html:lang(ja) h2,html:lang(ja) h3,html:lang(ja) p{word-break:auto-phrase}
+html:lang(ja) h1,html:lang(ja) h2,html:lang(ja) h3,html:lang(ja) .msg,html:lang(ja) .big,html:lang(ja) .btn,html:lang(ja) .th{font-weight:800}
+html:lang(ja) .logo h1{font-family:'Jua',sans-serif;font-weight:400}
+.reading{font-size:17px;font-weight:700;color:var(--sub);margin:-6px 0 14px}
+html:lang(ja) .stat h3{font-size:22px}

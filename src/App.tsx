@@ -6,6 +6,7 @@ import { Scene } from './components/Scene'
 import { toggleFullscreen } from './fullscreen'
 import { useFlowMode } from './hooks/useFlowMode'
 import { useSceneNavigation } from './hooks/useSceneNavigation'
+import { t } from './i18n'
 import { scenes } from './scenes'
 
 export default function App() {
@@ -41,8 +42,11 @@ export default function App() {
       {!flow && (
         <>
           <Menu labels={scenes.map((s) => s.label)} current={current} onSelect={go} />
+          <a id="lang" href={t.other.href} lang={t.other.href === '/ja' ? 'ja' : 'ko'}>
+            {t.other.label}
+          </a>
           <button id="full" type="button" onClick={toggleFullscreen}>
-            전체화면 (F)
+            {t.fullscreen}
           </button>
         </>
       )}

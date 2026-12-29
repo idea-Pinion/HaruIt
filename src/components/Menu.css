@@ -4,5 +4,6 @@
 #menu button[aria-current]{color:#06301F}
 #pill{position:absolute;top:5px;bottom:5px;left:0;width:0;border-radius:99px;background:var(--mint);transition:transform .35s var(--out),width .35s var(--out)}
 #full{position:fixed;right:14px;bottom:18px;z-index:20;border:1px solid var(--line);background:#fff;border-radius:99px;font-size:13px;font-weight:700;color:var(--sub);padding:8px 14px;cursor:pointer}
-html.flow #menu,html.flow #full{display:none}
-@media (max-width:900px){#menu button{padding:6px 8px;font-size:12px}#full{display:none}}
+#lang{position:fixed;left:14px;bottom:18px;z-index:20;border:1px solid var(--line);background:#fff;border-radius:99px;font-size:13px;font-weight:700;color:var(--sub);padding:8px 14px;text-decoration:none}
+html.flow #menu,html.flow #full,html.flow #lang{display:none}
+@media (max-width:900px){#menu button{padding:6px 8px;font-size:12px}#full,#lang{display:none}}

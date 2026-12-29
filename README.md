@@ -30,3 +30,7 @@ src/
 ```powershell
 npx.cmd --yes vercel@latest deploy --prod
 ```
+
+## 일본어판
+
+주소 뒤에 `/ja`를 붙이면 일본어로 보입니다. 문구는 `src/i18n/ko.tsx`, `src/i18n/ja.tsx`에 있습니다.
